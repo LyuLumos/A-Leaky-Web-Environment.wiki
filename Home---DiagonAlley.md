@@ -1,3 +1,5 @@
+![logo](https://github.com/LyuLumos/A-Leaky-Web-Environment/blob/main/doc_img/logo.png)
+
 ### 0x00 - 编辑日志
 
 |   时间   |   版本号   |   编辑者   |   编辑明细   |
