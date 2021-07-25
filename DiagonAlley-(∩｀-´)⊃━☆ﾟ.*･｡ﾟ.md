@@ -45,7 +45,7 @@
 
     - 巫师：在魔法部注册登记、并且拥有统一分配的 `(WIZARD_ACCOUNT, PASSWORD)` 的巫师，可以浏览 ***DiagonAlley*** 的所有页面并且购买商品
 
-    - 麻瓜：***DiagonAlley*** 禁止麻瓜访问，但仍有许多精通互联网攻技术的麻瓜可以绕过网站的鉴权机制进行访问
+    - 麻瓜：***DiagonAlley*** 禁止麻瓜访问，但仍有许多精通互联网攻击技术的麻瓜可以绕过网站的鉴权机制购买魔法物品😡
 
     ![img](https://github.com/LyuLumos/A-Leaky-Web-Environment/blob/main/doc_img/use-case-diagram.PNG)
 
