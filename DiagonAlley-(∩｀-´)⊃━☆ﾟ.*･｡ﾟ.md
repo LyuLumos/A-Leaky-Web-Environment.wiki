@@ -19,7 +19,7 @@
 
 ### 0x02 - DiagonAlley 开发背景
 
-得益于互联网技术的飞速发展，麻瓜世界中商品的交易变得十分高效而便捷。为了防止 COVID-19 在魔法世界中的扩大传播并且降低未成年巫师在对角巷中走丢及被黑巫师诱拐事件的发生频率，魔法部特委托在麻瓜世界研修互联网技术的特派巫师 <span style="color:orange;font-family:HGHUATI_CNKI">*Hufflepuff* - LyuLumos</span> 和 <span style="color:green;font-family:HGHUATI_CNKI">*Slytherin* - idchannov</span> 开发 ***DiagonAlley*** 电商交易门户，满足巫师们的购物需求。
+得益于互联网技术的飞速发展，麻瓜世界中商品的交易变得十分高效而便捷。为了防止 COVID-19 在魔法世界中的扩大传播并且降低未成年巫师在对角巷中走丢及被黑巫师诱拐事件的发生频率，魔法部特委托在麻瓜世界研修互联网技术的特派巫师 <span style="color:blue;font-family:HGHUATI_CNKI">*Ravenclaw* - LyuLumos</span> 和 <span style="color:green;font-family:HGHUATI_CNKI">*Slytherin* - idchannov</span> 开发 ***DiagonAlley*** 电商交易门户，满足巫师们的购物需求。
 
 ### 0x03 - 关于 DiagonAlley
 
