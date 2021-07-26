@@ -43,7 +43,11 @@
 
 - **系统角色**
 
-    - 巫师：在魔法部注册登记、并且拥有统一分配的 `(WIZARD_ACCOUNT, PASSWORD)` 的巫师，可以浏览 ***DiagonAlley*** 的所有页面并且购买商品
+    - 巫师：
+
+        - Authorized：在魔法部注册登记、并且拥有统一分配的 `(WIZARD_ACCOUNT, PASSWORD)` 的巫师，可以浏览 ***DiagonAlley*** 的所有页面并且购买商品
+
+        - Unauthorized：未在魔法部注册登记、无统一分配的 `(WIZARD_ACCOUNT, PASSWORD)` 的巫师，无法访问 ***DiagonAlley*** 并且购买魔法物品
 
     - 麻瓜：***DiagonAlley*** 禁止麻瓜访问，但仍有许多精通互联网攻击技术的麻瓜可以绕过网站的鉴权机制购买魔法物品😡
 
