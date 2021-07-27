@@ -6,4 +6,4 @@
 - [API接口设计说明](https://github.com/LyuLumos/A-Leaky-Web-Environment/wiki/API%E6%8E%A5%E5%8F%A3%E8%AE%BE%E8%AE%A1%E8%AF%B4%E6%98%8E)
     - [0x00 - 用户登录登出相关](#0x00---用户登录登出相关)
     - [0x01 - 展示相关](#0x01---展示相关)
-    - [0x002 - 购买相关](#0x002---购买相关)
+    - [0x02 - 购买相关](#0x02---购买相关)
