@@ -55,7 +55,7 @@
 
 - **前端界面设计**
 
-    - 登陆界面
+    - 登录界面
 
         ![img](https://github.com/LyuLumos/A-Leaky-Web-Environment/blob/main/doc_img/login-start.PNG)
         
